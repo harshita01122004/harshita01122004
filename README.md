@@ -67,11 +67,6 @@ Web applications built using React.js and JavaScript.
 - LLM Integration
 - Advanced AI Application Development
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshita01122004&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshita01122004&layout=compact)
 
 ## 🔥 GitHub Streak
 
